@@ -1,0 +1,11 @@
+{
+  "name": "ls_js",
+  "version": "1.0.0",
+  "description": "random ls in node",
+  "main": "main.js",
+  "scripts": {
+    "test": "node main.js"
+  },
+  "author": "kushan",
+  "license": "MIT"
+}
